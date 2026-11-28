@@ -14,7 +14,7 @@
   "advisory_id": "AA22-294A",
   "published": "2022-10-21",
   "publisher": "FBI, CISA, HHS",
-  "path": "data/raw/advisories/cisa-aa22-294a-daixin.md",
+  "path": "data\\raw\\advisories\\cisa-aa22-294a-daixin.md",
   "techniques": [
    "T1003",
    "T1078",
@@ -47,7 +47,7 @@
   "advisory_id": "AA23-075A",
   "published": "2023-03-16",
   "publisher": "FBI, CISA, MS-ISAC",
-  "path": "data/raw/advisories/cisa-aa23-075a-lockbit3.md",
+  "path": "data\\raw\\advisories\\cisa-aa23-075a-lockbit3.md",
   "techniques": [
    "T1003.001",
    "T1021.001",
@@ -96,7 +96,7 @@
   "advisory_id": "AA23-319A",
   "published": "2023-11-15",
   "publisher": "FBI, CISA, MS-ISAC",
-  "path": "data/raw/advisories/cisa-aa23-319a-rhysida.md",
+  "path": "data\\raw\\advisories\\cisa-aa23-319a-rhysida.md",
   "techniques": [
    "T1003.003",
    "T1016",
@@ -140,7 +140,7 @@
   "advisory_id": "AA23-352A",
   "published": "2023-12-18",
   "publisher": "FBI, CISA, ASD's ACSC",
-  "path": "data/raw/advisories/cisa-aa23-352a-play.md",
+  "path": "data\\raw\\advisories\\cisa-aa23-352a-play.md",
   "techniques": [
    "T1003",
    "T1016",
@@ -178,7 +178,7 @@
   "advisory_id": "AA23-353A",
   "published": "2023-12-19",
   "publisher": "FBI, CISA, HHS",
-  "path": "data/raw/advisories/cisa-aa23-353a-alphv-blackcat.md",
+  "path": "data\\raw\\advisories\\cisa-aa23-353a-alphv-blackcat.md",
   "techniques": [
    "T1486",
    "T1555",
@@ -208,7 +208,7 @@
   "advisory_id": "AA24-109A",
   "published": "2024-04-18",
   "publisher": "FBI, CISA, Europol EC3, NCSC-NL",
-  "path": "data/raw/advisories/cisa-aa24-109a-akira.md",
+  "path": "data\\raw\\advisories\\cisa-aa24-109a-akira.md",
   "techniques": [
    "T1003",
    "T1003.001",
@@ -251,7 +251,7 @@
   "advisory_id": "AA24-131A",
   "published": "2024-05-10",
   "publisher": "FBI, CISA, HHS, MS-ISAC",
-  "path": "data/raw/advisories/cisa-aa24-131a-black-basta.md",
+  "path": "data\\raw\\advisories\\cisa-aa24-131a-black-basta.md",
   "techniques": [
    "T1036",
    "T1059.001",
@@ -296,7 +296,7 @@
   "advisory_id": "AA25-050A",
   "published": "2025-02-19",
   "publisher": "FBI, CISA, MS-ISAC",
-  "path": "data/raw/advisories/cisa-aa25-050a-ghost.md",
+  "path": "data\\raw\\advisories\\cisa-aa25-050a-ghost.md",
   "techniques": [
    "T1003",
    "T1018",
@@ -344,7 +344,7 @@
   "advisory_id": "AA25-071A",
   "published": "2025-03-12",
   "publisher": "FBI, CISA, MS-ISAC",
-  "path": "data/raw/advisories/cisa-aa25-071a-medusa.md",
+  "path": "data\\raw\\advisories\\cisa-aa25-071a-medusa.md",
   "techniques": [
    "T1003.001",
    "T1016",
@@ -393,7 +393,7 @@
   "advisory_id": "AA25-203A",
   "published": "2025-07-22",
   "publisher": "FBI, CISA, HHS, MS-ISAC",
-  "path": "data/raw/advisories/cisa-aa25-203a-interlock.md",
+  "path": "data\\raw\\advisories\\cisa-aa25-203a-interlock.md",
   "techniques": [
    "T1007",
    "T1016",
@@ -434,7 +434,7 @@
   "advisory_id": "StopRansomware-Guide-2023",
   "published": "2023-05-23",
   "publisher": "CISA, MS-ISAC, FBI, NSA",
-  "path": "data/raw/playbooks/cisa-ransomware-response-checklist.md",
+  "path": "data\\raw\\playbooks\\cisa-ransomware-response-checklist.md",
   "techniques": [],
   "n_chunks": 7
  },
@@ -452,7 +452,7 @@
   "advisory_id": "synthesis",
   "published": "2026-10-30",
   "publisher": "Group 3B synthesis of CISA #StopRansomware advisory mitigation sections",
-  "path": "data/raw/playbooks/ransomware-prevention-baseline.md",
+  "path": "data\\raw\\playbooks\\ransomware-prevention-baseline.md",
   "techniques": [
    "T1190",
    "T1219",
