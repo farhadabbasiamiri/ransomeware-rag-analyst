@@ -1,0 +1,5 @@
+{
+ "embedder": "tfidf-lsa",
+ "n_chunks": 190,
+ "dim": 189
+}
